@@ -1,0 +1,96 @@
+[
+  {
+    "institution": "Apollo Global",
+    "defi_project": "Morpho",
+    "move_type": "token_purchase",
+    "amount_usd": null,
+    "details": "Apollo accumulating MORPHO governance tokens for DeFi lending strategy. Exploring Morpho Blue for institutional lending pools.",
+    "date": "2025-Q1",
+    "verified": false,
+    "related_tokens": [
+      "MORPHO"
+    ]
+  },
+  {
+    "institution": "BlackRock",
+    "defi_project": "Ethereum / Securitize",
+    "move_type": "tokenized_fund",
+    "amount_usd": 500000000,
+    "details": "BUIDL fund launched - tokenized Treasury fund on Ethereum via Securitize. Instant 24/7 settlement, on-chain ownership.",
+    "date": "2024-03",
+    "verified": true,
+    "related_tokens": [
+      "BUIDL"
+    ]
+  },
+  {
+    "institution": "BlackRock",
+    "defi_project": "Uniswap",
+    "move_type": "strategic_interest",
+    "amount_usd": null,
+    "details": "Exploring DEX infrastructure for BUIDL redemptions. Uniswap v3 liquidity potential for tokenized assets.",
+    "date": "2025-01",
+    "verified": false,
+    "related_tokens": [
+      "UNI"
+    ]
+  },
+  {
+    "institution": "Superstate",
+    "defi_project": "Compound / Aave",
+    "move_type": "collateral_integration",
+    "amount_usd": null,
+    "details": "USTB (tokenized Treasuries) as collateral in DeFi. Partnering with major lending protocols.",
+    "date": "2024-Q4",
+    "verified": true,
+    "related_tokens": [
+      "USTB"
+    ]
+  },
+  {
+    "institution": "Franklin Templeton",
+    "defi_project": "Polygon / Ethereum",
+    "move_type": "RWA_onchain",
+    "amount_usd": 400000000,
+    "details": "OnChain US Government Money Fund on Polygon and Ethereum. $400M+ tokenized.",
+    "date": "2024",
+    "verified": true,
+    "related_tokens": [
+      "FOBXX"
+    ]
+  },
+  {
+    "institution": "a16z, Christie's Ventures, others",
+    "defi_project": "LayerZero",
+    "move_type": "investment",
+    "amount_usd": 120000000,
+    "details": "Series B raised for cross-chain messaging. TradFi interest in settlement rails.",
+    "date": "2024",
+    "verified": true,
+    "related_tokens": [
+      "ZRO"
+    ]
+  },
+  {
+    "institution": "Goldman Sachs, BNY Mellon, Cboe, others",
+    "defi_project": "Canton",
+    "move_type": "consortium_partnership",
+    "amount_usd": null,
+    "details": "Canton Network - Daml-based privacy-enabled financial network. 30+ institutions testing inter-firm settlement.",
+    "date": "2023-2024",
+    "verified": true,
+    "related_tokens": [
+      "CANTON"
+    ]
+  },
+  {
+    "institution": "Unknown / Research Pending",
+    "defi_project": "Tempo",
+    "move_type": "investment_research",
+    "amount_usd": null,
+    "details": "Tempo protocol - need to verify institutional involvement. Possibly related to Payment vs Payment (PvP) settlement.",
+    "date": "2025",
+    "verified": false,
+    "related_tokens": []
+  }
+]
